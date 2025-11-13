@@ -1,0 +1,44 @@
+ body {
+      font-family: 'Poppins', sans-serif;
+      
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') center/cover no-repeat;
+      height: 85vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    /* Destination Cards */
+    .card img {
+      height: 200px;
+      object-fit: cover;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #222;
+      color: #fff;
+      padding: 20px 0;
+    }
+    footer a {
+      color: #f9cb4c;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    footer a:hover {
+      color: white;
+    }
